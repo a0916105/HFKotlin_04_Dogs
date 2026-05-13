@@ -13,4 +13,10 @@ fun main(args: Array<String>) {
     myDog.weight = 75
     println(myDog.weight)
     myDog.bark()
+
+    //Dog陣列
+    var dogs = arrayOf(Dog("Fido", 70, "Mixed"), Dog("Ripper", 10, "Poodle"))
+    dogs[1].weight = 15
+    println(dogs[1].weight)
+    dogs[1].bark()
 }
