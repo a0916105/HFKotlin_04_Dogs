@@ -1,6 +1,9 @@
 //從 Kotlin 1.4 開始就不允許使用底線 _ 作為合法識別符號。這是因為自 1.4 起，Kotlin 將 _ 保留為「未使用參數」的專用符號，避免與一般變數或屬性混淆。
 //fun()內的參數不能使用var和val宣告，但class的主建構式內的參數通常要使用var和val宣告，但省略時，需在內文定義，才能當成屬性
-class Dog(val name: String, var weight: Int, val breed: String) {   //主建構式
+class Dog(nameParam: String, weightParam: Int, breedParam: String) {   //主建構式。屬性是物件的區域變數。物件又稱實例，所以它的屬性又稱實例變數。
+    val name = nameParam
+    var weight = weightParam
+    val breed = breedParam
 
     fun bark() {
         println(if (weight < 20) "Yip!" else "Woof!")
