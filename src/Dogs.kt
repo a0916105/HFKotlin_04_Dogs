@@ -10,6 +10,7 @@ class Dog(val name: String, var weight: Int, breedParam: String) {   //主建構
     var activities = arrayOf("Walks")
     //調整一下建構式參數的值，再將它指派給屬性
     val breed = breedParam.uppercase()
+    //var temperament: String //屬性沒有初始化，所以程式無法編譯
 
     //建立那些屬性之後，執行另一個初始化區塊
     init {
