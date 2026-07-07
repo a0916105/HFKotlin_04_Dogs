@@ -11,6 +11,11 @@ class Dog(val name: String, var weight: Int, breedParam: String) {   //主建構
     //調整一下建構式參數的值，再將它指派給屬性
     val breed = breedParam.uppercase()
 
+    //建立那些屬性之後，執行另一個初始化區塊
+    init {
+        println("The breed is $breed.")
+    }
+
     fun bark() {
         println(if (weight < 20) "Yip!" else "Woof!")
     }
