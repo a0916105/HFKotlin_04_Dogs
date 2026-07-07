@@ -13,6 +13,10 @@ class Dog(val name: String, var weight: Int, breedParam: String) {   //主建構
     //var temperament: String //屬性沒有初始化，所以程式無法編譯
     lateinit var temperament: String //lateinit只能對var宣告，讓編譯器知道:該屬性還沒被初始化，而且稍後你會處理它
 
+    //使用getter建立不需要初始化的屬性weightInKgs(將weight轉換成公斤)，因為它的值是在getter裡算出來的
+    val weightInKgs: Double
+        get() = weight / 2.2
+
     //建立那些屬性之後，執行另一個初始化區塊
     init {
         println("The breed is $breed.")
@@ -35,6 +39,7 @@ fun main(args: Array<String>) {
     println(myDog.name)
     myDog.weight = 75
     println(myDog.weight)
+    println("Weight in Kgs is ${myDog.weightInKgs}")
     myDog.bark()
     myDog.activities = arrayOf("Walks", "Fetching balls", "Frisbee")
     for (item in myDog.activities) {
