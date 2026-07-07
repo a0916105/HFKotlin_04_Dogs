@@ -23,6 +23,13 @@ class Dog(val name: String, var weight: Int, breedParam: String) {   //主建構
     }
 }
 
+//建立無建構式類別
+class Duck {
+    fun quack() {
+        println("Quack! Quack! Quack!")
+    }
+}
+
 fun main(args: Array<String>) {
     var myDog = Dog("Fido", 70, "Mixed")
     println(myDog.name)
@@ -40,4 +47,8 @@ fun main(args: Array<String>) {
     dogs[1].weight = 15
     println(dogs[1].weight)
     dogs[1].bark()
+
+    //建立無建構式類別的物件
+    var myDuck = Duck()
+    myDuck.quack()
 }
